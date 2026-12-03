@@ -12,7 +12,7 @@ It plays in any modern browser, on desktop or phone, with no account and no inst
 
 Open `index.html` in a browser. The whole game is that one file: art, sound and music are built in. The only outside request is for two Google Fonts used in the HUD; without them it falls back to system fonts.
 
-To put it online, see [Publish with GitHub Pages](#publish-with-github-pages) below.
+To put it online, see [Publish with GitHub Pages](#publish-with-github-pages) below. On iPhone, open the site in Safari, tap Share, then **Add to Home Screen** to get the game as an app icon that opens full screen.
 
 ## Controls
 
@@ -67,6 +67,8 @@ index.html        The game (single file)
 art/              Game-ready sprites: Lauren's sheet and portrait, buyers, photographer, sign, RE/MAX All-Pro logo
 press/            Poster and screenshots
 tests/playtest.js Automated playthrough on desktop and phone (Playwright)
+icons/            Home-screen and browser icons (from the poster)
+manifest.webmanifest  App name and icons for "Add to Home Screen"
 ```
 
 ## Testing
