@@ -1,0 +1,12 @@
+{
+  "name": "openhouse96",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OPEN HOUSE '96: stage the house, wrangle the dog, sell the yard. A browser arcade game starring Lauren Sandoval.",
+  "scripts": {
+    "test": "node tests/playtest.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
