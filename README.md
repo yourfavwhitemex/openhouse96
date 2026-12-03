@@ -6,7 +6,7 @@
 
 Lauren Sandoval of RE/MAX All-Pro has five in-game minutes to get a sunny Southern California bungalow ready before the buyers pull into the driveway at 1:00. The laundry is on the couch, the open-house sign is still in her car, the side gate won't stay latched, and Biscuit the dog has plans of his own. OPEN HOUSE '96 is a chunky late-'90s pixel-art arcade game: about 90 seconds of setup, then a walking tour where every choice shows up in the buyers' reactions.
 
-It plays in any modern browser, on desktop or phone, with no account and no install.
+It plays in any modern browser, on desktop or phone, with no account and no install. Press and creators: see the [media kit](https://openhouse96.victorianuestra.com/press/).
 
 ## Play
 
@@ -65,7 +65,7 @@ After a minute or two the game is live at `https://openhouse96.victorianuestra.c
 ```
 index.html        The game (single file)
 art/              Game-ready sprites: Lauren's sheet and portrait, buyers, photographer, sign, RE/MAX All-Pro logo
-press/            Poster and screenshots
+press/            Media kit page (press/index.html): copy, fact sheet, logo, key art, banner, screenshots
 tests/playtest.js Automated playthrough on desktop and phone (Playwright)
 icons/            Home-screen and browser icons (from the poster)
 manifest.webmanifest  App name and icons for "Add to Home Screen"

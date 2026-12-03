@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OPEN HOUSE '96 Media Kit</title>
+<meta name="description" content="OPEN HOUSE '96: a 90-second arcade scramble starring real estate agent Lauren Sandoval. Stage the house, wrangle the dog, sell the yard.">
+<meta property="og:title" content="OPEN HOUSE '96 Media Kit">
+<meta property="og:description" content="Stage the house. Wrangle the dog. Sell the yard. Free in your browser.">
+<meta property="og:image" content="https://openhouse96.victorianuestra.com/press/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a 1996 cartridge press sheet, sunny and upbeat, warm toward a hustling agent
+   IDEA: the game box and its manual, laid out on a bright SoCal afternoon
+   PICTURE: the poster key art beside the banner, framed in sun yellow
+   COLOUR and TYPE: deep sky blue ground, sun yellow, mint stucco, terracotta; Pixelify Sans heads, Work Sans body
+   LAYOUT: logo and banner up top, facts beside, then copy, features, the showing, screenshots, art */
+:root{color-scheme:dark;--bg:#0f2c74;--bg2:#143891;--ink:#f3f6ff;--mute:#c3cdee;--y:#ffd23a;--o:#ff9a2a;--m:#9fd9bf;--t:#c8643c;--line:#2c4ea8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Work Sans',system-ui,sans-serif;overflow-x:clip}
+img{image-rendering:pixelated;display:block;max-width:100%;height:auto}
+img.soft{image-rendering:auto}
+h1,h2,h3,.px{font-family:'Pixelify Sans',monospace;font-weight:700;line-height:1.1}
+h2{font-size:clamp(26px,3.4vw,36px);margin:0 0 18px;color:var(--y);text-wrap:balance}
+h3{font-size:18px;margin:0 0 6px;color:var(--ink)}
+a{color:var(--y)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:linear-gradient(180deg,#123e9e 0,#0f2c74 100%);border-bottom:4px solid var(--t)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.logo{width:min(100%,560px);margin:0 0 10px;border:4px solid #fff;outline:4px solid var(--t)}
+.tag{font-family:'Pixelify Sans',monospace;font-weight:700;color:var(--y);font-size:clamp(18px,2.2vw,24px);margin:0 0 22px}
+.tv{border:6px solid var(--y);box-shadow:0 0 0 6px var(--t),12px 14px 0 6px #071a4a;background:#000}
+.cap{color:var(--mute);font-size:14px;margin-top:22px}
+.play{display:inline-flex;align-items:center;min-height:48px;margin-top:18px;padding:0 20px;background:var(--y);color:#1b1030;font:700 18px 'Pixelify Sans',monospace;text-decoration:none;box-shadow:inset -4px -4px 0 #b8860b,inset 4px 4px 0 #fff2a8}
+.play:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.facts{background:#0b2262;border:3px solid var(--line);padding:18px 20px}
+.facts dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 16px}
+.facts dt{font-family:'Pixelify Sans',monospace;font-weight:700;color:var(--m);font-size:15px;padding-top:1px;white-space:nowrap}
+.facts dd{margin:0}
+.pitch{margin:18px 0 0;padding:16px 18px;background:var(--y);color:#1b1030;font-weight:600;font-size:18px;line-height:1.45}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:22px}
+.copy{background:var(--bg2);border:3px solid var(--line);padding:18px;display:flex;flex-direction:column;gap:12px}
+.copy p{margin:0;max-width:70ch}
+.copy .meta{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.copy .meta span{color:var(--mute);font-size:14px}
+button{font:700 15px 'Pixelify Sans',monospace;background:var(--t);color:#fff;border:0;min-height:44px;padding:0 16px;cursor:pointer;box-shadow:inset -3px -3px 0 #8a3a1e,inset 3px 3px 0 #ee9a72}
+button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;list-style:none;padding:0;margin:0}
+.feat li{border-top:4px solid var(--y);padding-top:12px}
+.feat p{margin:0;color:var(--mute)}
+.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.sign{display:inline-block;background:#fbf5ec;color:#14285e;font-family:'Pixelify Sans',monospace;font-weight:700;font-size:18px;padding:6px 12px;border:3px solid #14285e;outline:3px solid var(--t);margin:3px 3px 12px}
+.route p{margin:0;color:var(--mute)}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.shots figure{flex:0 0 min(78vw,300px);margin:0;scroll-snap-align:start}
+.shots img{width:100%;border:4px solid #000;outline:3px solid var(--line)}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.nav{display:flex;gap:8px;margin-bottom:14px}
+.art{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;align-items:start}
+.art figure{margin:0;background:#0b2262;border:3px solid var(--line);padding:14px}
+.note{color:var(--mute);font-size:14px;margin:14px 0 0}
+footer{border-top:4px solid var(--t);color:var(--mute);font-size:14px}
+footer p{margin:0 0 8px;max-width:90ch}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <img class="logo soft" src="logo.png" width="865" height="295" alt="OPEN HOUSE '96 logo: orange pixel letters and a gold key over a blue SoCal sky">
+      <p class="tag">Stage the house. Wrangle the dog. Sell the yard.</p>
+      <div class="tv"><img class="soft" src="banner.png" width="1920" height="1080" alt="Banner: the poster of Lauren Sandoval beside the open-house sign, next to two gameplay screens of the bungalow"></div>
+      <p class="cap">Banner, 1920×1080. Poster key art beside real gameplay at 2×.</p>
+      <a class="play" href="../">Play it free</a>
+    </div>
+    <aside class="facts" aria-label="Fact sheet">
+      <h2 style="font-size:24px">Fact sheet</h2>
+      <dl>
+        <dt>Title</dt><dd>OPEN HOUSE '96</dd>
+        <dt>First level</dt><dd>The Bungalow</dd>
+        <dt>Starring</dt><dd>Lauren Sandoval, RE/MAX All-Pro agent</dd>
+        <dt>Genre</dt><dd>Arcade time management: stage, wrangle, tour</dd>
+        <dt>Platform</dt><dd>Web browser, desktop and phone; installs to the iPhone home screen</dd>
+        <dt>Controls</dt><dd>Arrows or WASD to move, Space to interact, Shift to dash, Esc to pause. On phones: thumbstick, a big context-sensitive INTERACT button and DASH.</dd>
+        <dt>Run length</dt><dd>About two minutes: 90 seconds of setup, then the tour</dd>
+        <dt>Players</dt><dd>1</dd>
+        <dt>Price</dt><dd>Free, no account</dd>
+        <dt>Saves</dt><dd>Best score kept in the browser</dd>
+        <dt>Setting</dt><dd>A mint-green Southern California bungalow on a sunny afternoon, in late-’90s pixel art. The street address is fictional.</dd>
+      </dl>
+      <p class="pitch">The buyers arrive at 1:00. The laundry is on the couch, the sign is still in the car, and Biscuit has his eye on the side gate.</p>
+    </aside>
+  </div>
+</header>
+
+<section class="band"><div class="wrap">
+  <h2>Ready-to-use copy</h2>
+  <div class="cols" id="copy"></div>
+</div></section>
+
+<section class="band" style="background:var(--bg2)"><div class="wrap">
+  <h2>What makes it play</h2>
+  <ul class="feat">
+    <li><h3>Five minutes, four tasks</h3><p>Open the blinds, stash the laundry, set out the flyers and plant the sign, in any order. The clock starts the moment she takes the keys.</p></li>
+    <li><h3>One pair of hands</h3><p>Lauren carries one thing at a time, and you can see it in her hands. Grab something else and she sets down what she was holding.</p></li>
+    <li><h3>Biscuit has plans</h3><p>When the side gate swings open he perks up, crouches and bolts for the driveway. A treat from the kitchen jar lures him home.</p></li>
+    <li><h3>Sprinklers on a timer</h3><p>Shut them off early, or deal with a soaked yard. Dash through the spray with an armful of flyers and they go everywhere.</p></li>
+    <li><h3>Lead the tour</h3><p>The buyers follow you room to room. They want room for their dog and good afternoon light, and they react to what's actually there.</p></li>
+    <li><h3>A score out of 10</h3><p>House ready, dog and yard, and the tour, plus a comment straight from the buyers. Offer incoming takes 8 or better.</p></li>
+  </ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>How a showing plays</h2>
+  <div class="route">
+    <div><span class="sign">12:55 GET READY</span><p>The photographer texts that he needs light. Take the keys, open the blinds, move the laundry to the hall basket, put the flyers by the door and plant the RE/MAX sign on the front lawn.</p></div>
+    <div><span class="sign">12:57 THE GATE SWINGS</span><p>The sprinkler timer clicks on and the unlatched side gate swings open. Latched it early? Biscuit stays put. If not, you've got a few seconds before he's on the driveway.</p></div>
+    <div><span class="sign">1:00 SHOW THE HOUSE</span><p>The buyers pull into the driveway ready or not. Greet them at the porch, pick two stops, and show off what they asked for: a yard for the dog, or that afternoon light.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--bg2)"><div class="wrap">
+  <h2>Screenshots</h2>
+  <div class="nav"><button id="prev" aria-label="Previous screenshot">Prev</button><button id="next" aria-label="Next screenshot">Next</button></div>
+  <div class="shots" id="shots" tabindex="0" aria-label="Screenshots"></div>
+  <p class="note">960×1280 PNG, each game pixel scaled 4×. Right-click or long-press any image to save it.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Logo and art</h2>
+  <div class="art">
+    <figure><img class="soft" src="logo.png" alt="OPEN HOUSE '96 logo on blue sky"><figcaption>Logo lockup, PNG, 865×295</figcaption></figure>
+    <figure><img class="soft" src="poster.png" alt="Key art: Lauren Sandoval in front of a mint-green bungalow with the RE/MAX All-Pro open-house sign, Biscuit running past the sprinklers"><figcaption>Key art (start screen), 941×1672</figcaption></figure>
+    <figure><img class="soft" src="banner.png" alt="Banner with the poster and two gameplay screens"><figcaption>Banner, 1920×1080 · <a href="thumb.png">thumbnail, 1200×675</a></figcaption></figure>
+  </div>
+  <p class="note">Please keep gameplay screenshots crisp: scale by whole numbers with nearest-neighbor, never smooth.</p>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <p>OPEN HOUSE '96, starring Lauren Sandoval of RE/MAX All-Pro. The RE/MAX All-Pro name and balloon logo belong to their owners and appear because the game stars one of their agents.</p>
+  <p>Lauren's sprite is drawn from her own pixel-art character sheet. Furniture, cars and trees are sprite stacks carved with <a href="https://github.com/danielwh2/sprite-stacking">sprite-stacking</a> (MIT). Music and sound are generated by the game. <a href="https://github.com/yourfavwhitemex/openhouse96">Source on GitHub</a>.</p>
+</div></footer>
+
+<script>
+{
+const COPY=[
+ ['One line','OPEN HOUSE \'96 is a two-minute arcade scramble starring real estate agent Lauren Sandoval: stage a SoCal bungalow, wrangle a runaway dog and give the buyers a tour worth an offer.'],
+ ['About 50 words','Lauren Sandoval of RE/MAX All-Pro has five in-game minutes before the buyers pull up. The laundry is on the couch, the sign is still in her car, and Biscuit the dog is eyeing the side gate. OPEN HOUSE \'96 is a chunky late-’90s pixel-art arcade game about the busiest five minutes in real estate.'],
+ ['About 100 words','OPEN HOUSE \'96 is a pixel-art arcade game starring Lauren Sandoval, a RE/MAX All-Pro agent with five in-game minutes to get a sunny Southern California bungalow ready. Open the blinds, stash the laundry, set out the flyers and plant the open-house sign, one armful at a time. Halfway through, the sprinklers kick on and the side gate swings open, and Biscuit the dog makes a run for it. At 1:00 the buyers pull in ready or not: lead them through two rooms and show them what they want. Every showing is scored out of 10, plays free in any browser, and keeps your best.']
+];
+const host=document.getElementById('copy');
+host.innerHTML=COPY.map((c,i)=>`<div class="copy"><div class="meta"><h3>${c[0]}</h3><button data-i="${i}">Copy</button></div><p>${c[1]}</p><span class="meta"><span>${c[1].split(/\s+/).length} words</span></span></div>`).join('');
+host.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;try{await navigator.clipboard.writeText(COPY[b.dataset.i][1]);b.textContent='Copied'}catch(_){b.textContent='Select text'}setTimeout(()=>b.textContent='Copy',1600)});
+const SH=[['screenshot_1.png','Title screen: the poster art, starring Lauren Sandoval'],['screenshot_2.png','12:55 on the porch: take the keys and the clock starts'],['screenshot_3.png','Blinds open, laundry in hand, sunlight across the living room'],['screenshot_4.png','The side gate swings open and Biscuit bolts for the driveway'],['screenshot_5.png','Dash through the sprinklers and the flyers go flying'],['screenshot_6.png','1:00: the buyers pull in and Lauren greets them'],['screenshot_7.png','First stop, the backyard: gate latched, sprinklers off'],['screenshot_8.png','Offer incoming: three category scores and the buyers’ verdict']];
+const sh=document.getElementById('shots');
+sh.innerHTML=SH.map(s=>`<figure><img src="${s[0]}" width="960" height="1280" loading="lazy" alt="${s[1]}"><figcaption>${s[1]}</figcaption></figure>`).join('');
+const go=d=>{const f=sh.querySelector('figure');const w=f?f.getBoundingClientRect().width+16:300;sh.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>go(-1));document.getElementById('next').addEventListener('click',()=>go(1));
+sh.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(1);e.preventDefault()}if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}});
+}
+</script>
+</body>
+</html>
