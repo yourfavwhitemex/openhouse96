@@ -58,7 +58,7 @@ She can carry one thing at a time. Grabbing something else drops what she is hol
 2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
 3. Set **Branch** to **main** and the folder to **/ (root)**, then select **Save**.
 
-After a minute or two the game is live at `https://<your-username>.github.io/openhouse96/`. Every push to `main` updates it. To use your own subdomain instead, add a `CNAME` file with the domain name and point a CNAME record at `<your-username>.github.io` with your DNS provider.
+After a minute or two the game is live at `https://openhouse96.victorianuestra.com` (custom domain set in `CNAME`). Every push to `main` updates it. To use your own subdomain instead, add a `CNAME` file with the domain name and point a CNAME record at `<your-username>.github.io` with your DNS provider.
 
 ## Project layout
 
