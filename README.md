@@ -87,3 +87,9 @@ The test plays the level with a bot on the keyboard and with touch on a phone-si
 - The RE/MAX All-Pro name and balloon logo belong to their owners and appear here because this game stars one of their agents.
 - Furniture, cars and trees are fake-3D "sprite stacks" carved with [sprite-stacking](https://github.com/danielwh2/sprite-stacking) (MIT).
 - HUD fonts: Pixelify Sans and Rubik, from Google Fonts.
+
+## Credits
+
+- Sound effects: [HAP 8-Bit SFX & Music Pack V2](https://hunteraudioproduction.com) by Hunter Audio Production, used under its license for use inside this game only (please don't extract them).
+- Pixel effects (staging burst, sprinkler splash, confetti, firework): [pixelfx](https://github.com/patch-gg/pixelfx) by Patch, MIT License, with parts adapted from Sprite Fusion's pixel art VFX by Hugo Duprez (MIT).
+- Diamond screen wipe: ported from [Universal Transition Shader](https://github.com/cashew-olddew/Universal-Transition-Shader) by cashew-olddew (CC0).
