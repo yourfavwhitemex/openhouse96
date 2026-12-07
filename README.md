@@ -40,7 +40,7 @@ She can carry one thing at a time. Grabbing something else drops what she is hol
 
 **2. The dog and the sprinklers.** About 35 seconds in, the sprinkler timer clicks on and the unlatched side gate swings open. Biscuit pricks up his ears, crouches, and bolts for the driveway. Latch the gate or shut off the timer early and that part never happens. If he gets out, a treat from the kitchen jar makes him follow Lauren home. Dash through running sprinklers and she slips; if she is carrying flyers they scatter and she has to pick all three up.
 
-**3. Show the house.** At 1:00 the buyers pull in whether the house is ready or not, and wait at the porch until Lauren greets them. Maya says their dog needs room to run; Dev asks about the afternoon light. Lead them to two stops (backyard, living room, or the kitchen's sunny nook or cabinets) and press Interact to show each one. Their reactions depend on the real state of the house.
+**3. Show the house.** At 1:00 the buyers pull in whether the house is ready or not, and wait at the porch until Lauren greets them. Maya says their dog needs room to run; Dev asks about the afternoon light. Lead them to two stops (backyard, living room, or the kitchen's sunny nook or cabinets) and press Interact to show each one. Their reactions depend on the real state of the house. If Lauren gets ahead of them, the stop starts on its own once they catch up. They give her about 45 seconds of walking time (the clock stops while anyone is talking), and Maya mentions their next showing when time is getting short.
 
 ## Scoring
 

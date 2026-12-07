@@ -369,7 +369,9 @@ function playUpd(dt){const p=S.p;
  if(S.gateOpen)S.gateA=Math.min(1,S.gateA+dt*3);else S.gateA=Math.max(0,S.gateA-dt*4);
  dogUpd(dt);phUpd(dt);vanUpd(dt);for(const b of S.by)if(b.vis)buyerUpd(b,dt);linesUpd(dt);
  if(S.phase==='setup'&&S.clk>=LEN)arrive();
- if(S.phase==='tour'){S.tourT+=dt;if(S.tourT>45&&!S.lines.length){say([[S.by[1],'We should get going soon.']]);wrapUp()}}
+ if(S.phase==='tour'){const pd=S.pend;if(pd){if(dist(S.p.x,S.p.y,pd.x,pd.y)>28)S.pend=null;else if(S.by.every(b=>dist(b.x,b.y,S.p.x,S.p.y)<64))showRoom(pd.room,pd.id)}
+  if(!S.lines.length)S.tourT+=dt;if(S.tourT>30&&!S.tourWarn&&!S.lines.length){S.tourWarn=true;say([[S.by[0],'We have another showing at 1:30.','q']])}
+  if(S.tourT>45&&!S.lines.length){say([[S.by[1],'We should get going soon.']]);wrapUp()}}
 }
 function slip(){const p=S.p;p.slip=.75;p.dash=0;sfx('slip');burst(p.x,p.y,'drop',10);pop(p.x,p.y-40,'WHOA!','#9fd8ff');
  if(S.hold==='flyers'){const n=S.flyers.held;S.flyers.held=0;S.hold=null;const sol=solids();let made=0;
@@ -385,7 +387,7 @@ function chaos(){S.chaos=true;const bits=[];const d=S.dog;
 function follow(o,spd,dt){if(!o.path.length)return true;const tgt=o.path[0];const dx=tgt[0]-o.x,dy=tgt[1]-o.y,d=Math.hypot(dx,dy),st=spd*dt;
  if(d<=st){o.x=tgt[0];o.y=tgt[1];o.path.shift()}else{o.x+=dx/d*st;o.y+=dy/d*st}if(Math.abs(dx)>.5){const nf=dx>0?1:-1;if(nf!==o.face&&spd>40&&o===S.dog){o.skid=.22;burst(o.x,o.y,'dust',4);sfx('skid')}o.face=nf}o.vy=dy;return !o.path.length}
 function trail2(o,dt,spd,gap){const L=o.lead;if(!L)return false;if(!o.lf||dist(L.x,L.y,o.lf[0],o.lf[1])>3){o.q.push([L.x,L.y]);o.lf=[L.x,L.y]}if(o.q.length>140)o.q.splice(0,o.q.length-140);
- if(dist(o.x,o.y,L.x,L.y)<gap||!o.q.length)return false;const t=o.q[0],dx=t[0]-o.x,dy=t[1]-o.y,d=Math.hypot(dx,dy),st=spd*dt;
+ const dL=dist(o.x,o.y,L.x,L.y);if(dL<gap||!o.q.length)return false;const t=o.q[0],dx=t[0]-o.x,dy=t[1]-o.y,d=Math.hypot(dx,dy),st=spd*(dL>gap+28?1.7:1)*dt;
  if(d<=st){o.x=t[0];o.y=t[1];o.q.shift()}else{o.x+=dx/d*st;o.y+=dy/d*st}if(Math.abs(dx)>.3)o.face=dx>0?1:-1;o.back=dy<-.2;return true}
 function dogUpd(dt){const d=S.dog;d.skid=Math.max(0,d.skid-dt);let moving=false;
  const wander=(spd,pool)=>{if(d.path.length){moving=true;follow(d,spd,dt)}else{d.t-=dt;if(d.t<=0){d.t=1.2+Math.random()*2.4;const opts=POOL[pool].filter(k=>k!==nearestNode(d.x,d.y,POOL[pool]));goNode(d,opts[(Math.random()*opts.length)|0])}}};
@@ -425,10 +427,10 @@ function startLine(){const l=S.lines[0];if(!l||l.started)return;l.started=true;l
 function linesUpd(dt){if(!S.lines.length)return;S.lineT+=dt;const l=S.lines[0];if(l.who.talkT!==undefined)l.who.talkT=Math.max(l.who.talkT,.2);
  if(S.lineT>2.2){S.lines.shift();S.lineT=0;if(S.lines.length)startLine();else if(S.after){const f=S.after;S.after=null;f()}}}
 function fxAt(o,k){if(k==='heart'){burst(o.x,o.y-30,'heart',5);sfx('heart')}else if(k==='spark')burst(o.x,o.y-30,'spark',8);else if(k==='sweat'){burst(o.x,o.y-30,'drop',5);sfx('bad')}else if(k==='q')pop(o.x,o.y-40,'?','#fff4d6');else if(k==='spray'){for(let i=0;i<14;i++)S.parts.push({x:o.x-10+Math.random()*20,y:o.y-34,vx:(Math.random()-.5)*30,vy:-20-Math.random()*20,life:1,kind:'drop'});sfx('hiss')}}
-function greet(){S.phase='tour';S.tourT=0;S.by.forEach(b=>{b.wait=false;b.tx=null;b.q=[];b.lf=null});S.by[0].lead=S.p;S.by[1].lead=S.by[0];act();
+function greet(){S.phase='tour';S.tourT=0;S.tourWarn=false;S.pend=null;S.by.forEach(b=>{b.wait=false;b.tx=null;b.q=[];b.lf=null});S.by[0].lead=S.p;S.by[1].lead=S.by[0];act();
  const L=[[S.p,'Welcome to 1996 Elm! Come on in.']];if(S.dogEscaped&&!dogSafe())L.push([S.p,"That's Biscuit. He's usually better at hosting."]);
  L.push([S.by[0],'Our dog needs room to run.']);L.push([S.by[1],"How's the light in the afternoon?"]);L.push([S.p,'Follow me. Two stops, then you decide.']);say(L)}
-function showRoom(room,id){const p=S.p;if(!S.by.every(b=>dist(b.x,b.y,p.x,p.y)<64)){say([[p,'Right this way, over here!']]);return}
+function showRoom(room,id){const p=S.p;if(!S.by.every(b=>dist(b.x,b.y,p.x,p.y)<64)){if(!S.pend)say([[p,'Right this way, over here!']]);S.pend={room,id,x:p.x,y:p.y};return}S.pend=null;
  const first=S.shown.length===0;S.shown.push(room);act();const L=[];let prepared=false,strong=0,want=false;
  if(room==='yard'){const ready=dogSafe()&&S.gateLatched&&!S.sprOn;S.shownMeta.yardReady=ready;
   if(ready){L.push([S.by[0],'Look at this yard!','heart']);L.push([S.by[1],'Fenced and latched. Rocket would love it out here.','heart']);prepared=want=true;strong=first?2:0}
