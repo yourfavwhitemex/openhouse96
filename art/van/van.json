@@ -1,0 +1,29 @@
+{
+  "name": "buyers_minivan_96",
+  "palette": {
+    "red": "#c8283c", "redDk": "#8e1a2c", "redLt": "#e85a6a", "glass": "#2a3f6a", "glassLt": "#6f9ad0",
+    "chrome": "#c9c9d6", "tire": "#1a1420", "hub": "#8a8a9a", "cream": "#fff4d6", "lamp": "#fff4b0", "tail": "#ff4a5a", "grille": "#3a2a3a"
+  },
+  "groups": [{ "name": "root", "pivot": [0, 0, 0] }],
+  "parts": [
+    { "name": "body", "group": "root", "from": [-8, 2, -13], "size": [16, 6, 28], "color": "red" },
+    { "name": "nose", "group": "root", "from": [-7.5, 2, -16], "size": [15, 5, 3], "color": "red" },
+    { "name": "hood", "group": "root", "from": [-7.5, 7, -15], "size": [15, 1, 3], "color": "redLt" },
+    { "name": "cabin", "group": "root", "from": [-7.5, 8, -12], "size": [15, 5, 26], "color": "glass" },
+    { "name": "roof", "group": "root", "from": [-7.5, 13, -11], "size": [15, 2, 25], "color": "redLt" },
+    { "name": "roofrack", "group": "root", "from": [-5, 15, -6], "size": [10, 1, 14], "color": "redDk" },
+    { "name": "pillar_a", "group": "root", "from": [-7.5, 8, -12], "size": [15, 5, 1], "color": "red" },
+    { "name": "pillar_b", "group": "root", "from": [-7.5, 8, -3], "size": [15, 5, 1.5], "color": "red" },
+    { "name": "pillar_c", "group": "root", "from": [-7.5, 8, 5], "size": [15, 5, 1.5], "color": "red" },
+    { "name": "pillar_d", "group": "root", "from": [-7.5, 8, 13], "size": [15, 5, 1], "color": "red" },
+    { "name": "glare", "group": "root", "from": [-6, 12, -12.2], "size": [5, 1, 1], "color": "glassLt" },
+    { "name": "stripe", "group": "root", "from": [-8.05, 6, -13], "size": [16.1, 1, 28], "color": "cream" },
+    { "name": "grille", "group": "root", "from": [-4, 3, -16.3], "size": [8, 2, 1], "color": "grille" },
+    { "name": "bumper_f", "group": "root", "from": [-8, 1, -17], "size": [16, 2, 1.5], "color": "chrome" },
+    { "name": "bumper_r", "group": "root", "from": [-8, 1, 15], "size": [16, 2, 1.5], "color": "chrome" },
+    { "name": "lamp_r", "group": "root", "from": [-7, 5, -16.4], "size": [3, 1.5, 1], "color": "lamp", "mirror_x": "lamp_l" },
+    { "name": "tail_r", "group": "root", "from": [-7.5, 5, 15], "size": [2, 3, 1], "color": "tail", "mirror_x": "tail_l" },
+    { "name": "wheel_fr", "group": "root", "shape": "cylinder", "pos": [-6, 3, -9], "r": 3, "h": 2.5, "seg": 12, "rot": [0, 0, 90], "pivot": [-6, 3, -9], "color": "tire", "mirror_x": "wheel_fl" },
+    { "name": "wheel_rr", "group": "root", "shape": "cylinder", "pos": [-6, 3, 9], "r": 3, "h": 2.5, "seg": 12, "rot": [0, 0, 90], "pivot": [-6, 3, 9], "color": "tire", "mirror_x": "wheel_rl" }
+  ]
+}

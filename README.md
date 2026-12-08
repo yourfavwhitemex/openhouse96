@@ -97,5 +97,8 @@ The test plays the level with a bot on the keyboard and with touch on a phone-si
 - Checklist and button icons: [Pixel Icon Library](https://github.com/hackernoon/pixel-icon-library) by HackerNoon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Keyboard pictures: Control Pack by Pixlyee, licensed for use inside this game only.
 - Banner ribbon: UI Pack: Pixel Adventure by [Kenney](https://kenney.nl) (CC0).
+- House lighting: the colour-ramp technique from [LutLight2D](https://github.com/NullTale/LutLight2D) by NullTale (MIT), rebuilt for canvas.
+- START button: made with the kit and method from [Pixel Worlds](https://github.com/finktheartist/pixel-worlds) by Justin Finkelman (MIT).
+- Buyers' minivan: modelled in [hakobench](https://github.com/harukaappscreate/hakobench) (MIT), see `art/van/`, and drawn with [sprite-stacking](https://github.com/danielwh2/sprite-stacking) (MIT).
 - Pixel effects (staging burst, sprinkler splash, confetti, firework): [pixelfx](https://github.com/patch-gg/pixelfx) by Patch, MIT License, with parts adapted from Sprite Fusion's pixel art VFX by Hugo Duprez (MIT).
 - Diamond screen wipe: ported from [Universal Transition Shader](https://github.com/cashew-olddew/Universal-Transition-Shader) by cashew-olddew (CC0).

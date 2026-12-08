@@ -46,7 +46,8 @@ async function play(browser, label, plan, mobile, speed = 1) {
   await page.goto(URL); await page.waitForTimeout(600);
   await page.screenshot({ path: path.join(SHOTS, label + '_title.png') });
   if (mobile) await page.tap('#menu button'); else await page.keyboard.press('Space');
-  await page.waitForTimeout(250);
+  // the START button opens the front door before the game begins
+  await page.waitForFunction(() => window.OH.S.mode === 'play', null, { timeout: 5000 }); await page.waitForTimeout(250);
   await page.addScriptTag({ content: BOT });
   await page.evaluate(s => { window.OH.speed = s; window.__press = 0; window.__acked = 0; window.__res = null; }, speed);
   await page.evaluate(plan => { window.BOT(plan).then(r => window.__res = r); }, plan);
