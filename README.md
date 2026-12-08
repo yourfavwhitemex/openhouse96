@@ -90,6 +90,12 @@ The test plays the level with a bot on the keyboard and with touch on a phone-si
 
 ## Credits
 
-- Sound effects: [HAP 8-Bit SFX & Music Pack V2](https://hunteraudioproduction.com) by Hunter Audio Production, used under its license for use inside this game only (please don't extract them).
+- Sound effects and the tour music (Music Loop 5): [HAP 8-Bit SFX & Music Pack V2](https://hunteraudioproduction.com) by Hunter Audio Production, used under its license for use inside this game only (please don't extract them).
+- Footsteps: [40 FREE PSX Crunchy Footsteps](https://itch.io/c/6202534/sounds) by Hazard Pay (royalty free).
+- Sprinkler spray: [Weather Elements](https://heltonyan.itch.io/weatherelements) by Helton Yan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Menu clicks: Interface Sounds by [Kenney](https://kenney.nl) (CC0).
+- Checklist and button icons: [Pixel Icon Library](https://github.com/hackernoon/pixel-icon-library) by HackerNoon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Keyboard pictures: Control Pack by Pixlyee, licensed for use inside this game only.
+- Banner ribbon: UI Pack: Pixel Adventure by [Kenney](https://kenney.nl) (CC0).
 - Pixel effects (staging burst, sprinkler splash, confetti, firework): [pixelfx](https://github.com/patch-gg/pixelfx) by Patch, MIT License, with parts adapted from Sprite Fusion's pixel art VFX by Hugo Duprez (MIT).
 - Diamond screen wipe: ported from [Universal Transition Shader](https://github.com/cashew-olddew/Universal-Transition-Shader) by cashew-olddew (CC0).
