@@ -1,104 +1,62 @@
 # OPEN HOUSE '96
 
-**Stage the house. Wrangle the dog. Sell the yard.**
+**Stage the house. Catch the dog. Start a bidding war.**
 
 <img src="press/poster.png" alt="OPEN HOUSE '96 poster" width="360">
 
-Lauren Sandoval of RE/MAX All-Pro has five in-game minutes to get a sunny Southern California bungalow ready before the buyers pull into the driveway at 1:00. The laundry is on the couch, the open-house sign is still in her car, the side gate won't stay latched, and Biscuit the dog has plans of his own. OPEN HOUSE '96 is a chunky late-'90s pixel-art arcade game: about 90 seconds of setup, then a walking tour where every choice shows up in the buyers' reactions.
+Lauren Sandoval of RE/MAX All-Pro has until 1:00 to turn a mess into a listing. Scoop up the clutter, bake the cookies, plant the sign, and keep the pet out of the hamper. Then the buyers arrive, and every one of them wants something different.
 
-It plays in any modern browser, on desktop or phone, with no account and no install. Press and creators: see the [media kit](https://openhouse96.victorianuestra.com/press/).
+A MexGaming game. Plays in any modern browser, on a phone or a keyboard, with no account and no install.
 
-## Play
+## How it plays
 
-Open `index.html` in a browser. The whole game is that one file: art, sound and music are built in. The only outside request is for two Google Fonts used in the HUD; without them it falls back to system fonts.
+1. **Get it ready (about 90 seconds).** Run over clutter to pick it up, and run past the hamper, sink, toy box, shelf or trash to drop it off. Open blinds, make the bed, mop spills. Jobs done back to back build a combo. Clear a room and it lights up.
+2. **Dress it up.** The sign, flowers, a candle and balloons are in Lauren's car. Cookies go in the oven, and need to come out in time.
+3. **Show it.** Buyers walk the house on their own and react to what they see. When one has a question, run over and pick the right answer.
+4. **Sell it.** Happy buyers make offers. Two very happy buyers start a bidding war. Accept, or counter and risk it.
 
-To put it online, see [Publish with GitHub Pages](#publish-with-github-pages) below. On iPhone, open the site in Safari, tap Share, then **Add to Home Screen** to get the game as an app icon that opens full screen.
+Commission buys upgrades. Each sale earns up to three stars and unlocks the next house.
+
+| House | Pet | Trouble |
+| --- | --- | --- |
+| The Bungalow | Biscuit the dog | Sprinklers |
+| The Desert Ranch | Waffles the goat | Wind and tumbleweeds |
+| The Beach Condo | Mochi the cat | A sandy surfer who wants the shower |
+| The Hills House | Bandit the raccoon | Little earthquakes |
 
 ## Controls
 
 | Action | Keyboard | Phone |
 | --- | --- | --- |
-| Move | WASD or arrow keys | Thumbstick |
-| Interact (one prompt for the closest object) | Space | Big INTERACT button (its label changes, like "Latch gate") |
-| Dash | Shift | DASH button |
-| Pause | Esc or P | PAUSE button |
-| Mute | M | SOUND button |
-| Restart | | RESTART button |
+| Move | WASD or arrows | Drag anywhere |
+| Action | Space | Big button |
+| Dash | Shift | DASH |
+| Answer | 1, 2, 3 or arrows and Space | Tap |
+| Pause / mute | Esc / M | Pause button |
 
-You can move and interact at the same time.
-
-## The Bungalow
-
-**1. Get the house ready (12:55 to 1:00).** The clock starts when Lauren takes the keys from the lockbox. Four staging tasks, one point each, in any order:
-
-- Open the living-room blinds and let the afternoon sun in.
-- Carry the laundry from the couch to the basket down the hall.
-- Take the RE/MAX flyers from the kitchen island to the entry table.
-- Grab the open-house sign from beside her car and plant it on the front lawn.
-
-She can carry one thing at a time. Grabbing something else drops what she is holding. When the blinds are open and the laundry is away, the photographer gets the shot.
-
-**2. The dog and the sprinklers.** About 35 seconds in, the sprinkler timer clicks on and the unlatched side gate swings open. Biscuit pricks up his ears, crouches, and bolts for the driveway. Latch the gate or shut off the timer early and that part never happens. If he gets out, a treat from the kitchen jar makes him follow Lauren home. Dash through running sprinklers and she slips; if she is carrying flyers they scatter and she has to pick all three up.
-
-**3. Show the house.** At 1:00 the buyers pull in whether the house is ready or not, and wait at the porch until Lauren greets them. Maya says their dog needs room to run; Dev asks about the afternoon light. Lead them to two stops (backyard, living room, or the kitchen's sunny nook or cabinets) and press Interact to show each one. Their reactions depend on the real state of the house. If Lauren gets ahead of them, the stop starts on its own once they catch up. They give her about 45 seconds of walking time (the clock stops while anyone is talking), and Maya mentions their next showing when time is getting short.
-
-## Scoring
-
-| Category | Points |
-| --- | --- |
-| House ready | 1 per staging task, up to 4 |
-| Dog and yard | 1 for Biscuit safe, 1 for sprinklers off |
-| Tour | 2 for opening in a ready backyard (or 1 for a strong indoor opener), 1 for a prepared second stop, 1 for showing what they asked for |
-
-8 to 10 is **OFFER INCOMING**, 5 to 7 is **THEY WANT A SECOND LOOK**, 0 to 4 is **THEY'RE STILL LOOKING**. The results screen shows each category and a comment from the buyers, and your best score is saved in the browser.
-
-## Publish with GitHub Pages
-
-1. In the repository, open **Settings → Pages**.
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Set **Branch** to **main** and the folder to **/ (root)**, then select **Save**.
-
-After a minute or two the game is live at `https://openhouse96.victorianuestra.com` (custom domain set in `CNAME`). Every push to `main` updates it. To use your own subdomain instead, add a `CNAME` file with the domain name and point a CNAME record at `<your-username>.github.io` with your DNS provider.
-
-## Project layout
+## Files
 
 ```
-index.html        The game (single file)
-art/              Game-ready sprites: Lauren's sheet and portrait, buyers, photographer, sign, RE/MAX All-Pro logo
-press/            Media kit page (press/index.html): copy, fact sheet, logo, key art, banner, screenshots
-tests/playtest.js Automated playthrough on desktop and phone (Playwright)
-icons/            Home-screen and browser icons (from the poster)
-manifest.webmanifest  App name and icons for "Add to Home Screen"
+index.html      The built game, one file. Made by build.py, so don't edit it by hand
+build.py        Joins src/ into index.html: python3 build.py
+src/core.js     Screen, sprites, text, input, sound
+src/cast.js     Buyers and their lines, house prices, upgrades
+src/game.js     Staging, pets, trouble, buyers
+src/draw.js     The world and the HUD
+src/ui.js       Menus, offers, results
+src/data.js     Packed art, floor plans, font and sound (generated)
+art/pipeline/   How the art is made: 3D models rendered to pixel sprites, floor plans, textures
+tests/          npm test plays the page with real taps and keys, then a bot sells all four houses
+press/          Media kit (still shows the first version)
 ```
-
-## Testing
-
-```
-npm install
-npx playwright install chromium
-npm test
-```
-
-The test plays the level with a bot on the keyboard and with touch on a phone-sized screen. It checks a perfect run, a messy run, the dog escape and treat lure, early gate and sprinkler prevention, the flyer scatter, and that Play Again resets everything. Screenshots go to `tests/shots/`.
 
 ## Credits
 
-- Lauren's sprites and portrait are made from her own pixel-art character sheet.
-- The RE/MAX All-Pro name and balloon logo belong to their owners and appear here because this game stars one of their agents.
-- Furniture, cars and trees are fake-3D "sprite stacks" carved with [sprite-stacking](https://github.com/danielwh2/sprite-stacking) (MIT).
-- HUD fonts: Pixelify Sans and Rubik, from Google Fonts.
-
-## Credits
-
-- Sound effects and the tour music (Music Loop 5): [HAP 8-Bit SFX & Music Pack V2](https://hunteraudioproduction.com) by Hunter Audio Production, used under its license for use inside this game only (please don't extract them).
-- Footsteps: [40 FREE PSX Crunchy Footsteps](https://itch.io/c/6202534/sounds) by Hazard Pay (royalty free).
+- Title art, sign and portrait are from Lauren's own artwork. The RE/MAX All-Pro name and balloon logo belong to their owners and appear because the game stars one of their agents.
+- Furniture, cars and plants: Furniture Kit, Nature Kit and Car Kit by [Kenney](https://kenney.nl) (CC0), rendered to pixel sprites. People, pets and props are modelled in code for this game. Rendering uses [three.js](https://github.com/mrdoob/three.js) (MIT).
+- Sound effects and music: [HAP 8-Bit SFX & Music Pack V2](https://hunteraudioproduction.com) by Hunter Audio Production, licensed for use inside this game only (please don't extract them).
+- Footsteps: 40 FREE PSX Crunchy Footsteps by Hazard Pay (royalty free). Menu click: Interface Sounds by Kenney (CC0).
 - Sprinkler spray: [Weather Elements](https://heltonyan.itch.io/weatherelements) by Helton Yan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- Menu clicks: Interface Sounds by [Kenney](https://kenney.nl) (CC0).
-- Checklist and button icons: [Pixel Icon Library](https://github.com/hackernoon/pixel-icon-library) by HackerNoon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- Keyboard pictures: Control Pack by Pixlyee, licensed for use inside this game only.
-- Banner ribbon: UI Pack: Pixel Adventure by [Kenney](https://kenney.nl) (CC0).
-- House lighting: the colour-ramp technique from [LutLight2D](https://github.com/NullTale/LutLight2D) by NullTale (MIT), rebuilt for canvas.
-- START button: made with the kit and method from [Pixel Worlds](https://github.com/finktheartist/pixel-worlds) by Justin Finkelman (MIT).
-- Buyers' minivan: modelled in [hakobench](https://github.com/harukaappscreate/hakobench) (MIT), see `art/van/`, and drawn with [sprite-stacking](https://github.com/danielwh2/sprite-stacking) (MIT).
-- Pixel effects (staging burst, sprinkler splash, confetti, firework): [pixelfx](https://github.com/patch-gg/pixelfx) by Patch, MIT License, with parts adapted from Sprite Fusion's pixel art VFX by Hugo Duprez (MIT).
-- Diamond screen wipe: ported from [Universal Transition Shader](https://github.com/cashew-olddew/Universal-Transition-Shader) by cashew-olddew (CC0).
+- Effects: [pixelfx](https://github.com/patch-gg/pixelfx) by Patch (MIT), with parts from Sprite Fusion's VFX by Hugo Duprez (MIT).
+- Screen wipe: after [Universal Transition Shader](https://github.com/cashew-olddew/Universal-Transition-Shader) by cashew-olddew (CC0).
+- Font: Pixel Operator by Jayvee Enaguas (CC0).
