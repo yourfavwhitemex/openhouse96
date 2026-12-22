@@ -10,7 +10,7 @@ A MexGaming game. Plays in any modern browser, on a phone or a keyboard, with no
 
 ## How it plays
 
-1. **Get it ready (about 90 seconds).** Run over clutter to pick it up, and run past the hamper, sink, toy box, shelf or trash to drop it off. Open blinds, make the bed, mop spills. Jobs done back to back build a combo. Clear a room and it lights up.
+1. **Get it ready (about two minutes).** Run over clutter to pick it up, and follow the dotted trail to the glowing hamper, sink, toy box, shelf or trash to drop it off. Open blinds, make the bed, mop spills. Jobs done back to back build a combo. Clear a room and it lights up.
 2. **Dress it up.** The sign, flowers, a candle and balloons are in Lauren's car. Cookies go in the oven, and need to come out in time.
 3. **Show it.** Buyers walk the house on their own and react to what they see. When one has a question, run over and pick the right answer.
 4. **Sell it.** Happy buyers make offers. Two very happy buyers start a bidding war. Accept, or counter and risk it.

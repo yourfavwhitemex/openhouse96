@@ -33,10 +33,10 @@ const CAST = [
 ];
 const TAGS = { yard: 'a big yard', light: 'sunlight', modern: 'modern stuff', storage: 'storage', quiet: 'quiet', party: 'party space', cozy: 'cozy rooms', kitchen: 'a real kitchen', view: 'a view', character: 'character', space: 'bedrooms' };
 const LV = [
-  { price: 189000, time: 88, n: 2, mess: 13, view: 'yard', blurb: 'Sunny starter home. Lemon tree. One very bad dog.', pet: ['dog', 'BISCUIT', 'bark'], bed: 'bedDog', haz: 'sprinklers', first: ['maya', 'gus'] },
-  { price: 134000, time: 90, n: 2, mess: 17, view: 'desert', blurb: 'High desert, big sky. The wind comes with it. So does the goat.', pet: ['goat', 'WAFFLES', 'bleat'], bed: 'bedGoat', haz: 'wind', first: ['rick', 'okafor'] },
-  { price: 262000, time: 92, n: 3, mess: 20, view: 'sea', blurb: 'Steps from the sand. The sand also steps to you.', pet: ['cat', 'MOCHI', 'v3'], bed: 'bedCat', haz: 'surfer', first: ['sunny', 'dot', 'roxy'] },
-  { price: 745000, time: 96, n: 3, mess: 24, view: 'city', blurb: 'Pool, skyline, movie-star money. And a raccoon.', pet: ['coon', 'BANDIT', 'v2'], bed: 'bedCoon', haz: 'quake', first: ['valentina', 'chip', 'nadia'] }];
+  { price: 189000, time: 125, n: 2, mess: 8, calm: 1, view: 'yard', blurb: 'Sunny starter home. Lemon tree. One very bad dog.', pet: ['dog', 'BISCUIT', 'bark'], bed: 'bedDog', haz: 'sprinklers', first: ['maya', 'gus'] },
+  { price: 134000, time: 120, n: 2, mess: 11, calm: .8, view: 'desert', blurb: 'High desert, big sky. The wind comes with it. So does the goat.', pet: ['goat', 'WAFFLES', 'bleat'], bed: 'bedGoat', haz: 'wind', first: ['rick', 'okafor'] },
+  { price: 262000, time: 120, n: 3, mess: 13, calm: .55, view: 'sea', blurb: 'Steps from the sand. The sand also steps to you.', pet: ['cat', 'MOCHI', 'v3'], bed: 'bedCat', haz: 'surfer', first: ['sunny', 'dot', 'roxy'] },
+  { price: 745000, time: 120, n: 3, mess: 16, calm: .35, view: 'city', blurb: 'Pool, skyline, movie-star money. And a raccoon.', pet: ['coon', 'BANDIT', 'v2'], bed: 'bedCoon', haz: 'quake', first: ['valentina', 'chip', 'nadia'] }];
 const UPS = [
   { id: 'shoes', name: 'CROSS TRAINERS', cost: 2500, ic: 'bolt', d: 'Move 15% faster. They squeak.' }, { id: 'tote', name: 'GIANT TOTE', cost: 3000, ic: 'hanger', d: 'Carry five things, not three.' },
   { id: 'pager', name: 'PAGER', cost: 3500, ic: 'clock', d: 'Ten more seconds before buyers.' }, { id: 'treat', name: 'GOOD TREATS', cost: 4500, ic: 'heart', d: 'A bribed pet naps twice as long.' }, { id: 'cards', name: 'GOLD CARDS', cost: 9000, ic: 'star', d: 'Every buyer starts out keener.' }];
